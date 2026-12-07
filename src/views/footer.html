@@ -1,0 +1,89 @@
+<footer class="bg-paper text-ink">
+  <div class="site-shell">
+    <include src="./views/components/event-info.html"></include>
+
+    <div class="flex flex-col items-center gap-5 border-t border-border py-6 desktop:flex-row">
+      <include src="./views/components/brand-link.html">
+        {
+          "extraClasses": "leading-normal desktop:flex-1"
+        }
+      </include>
+
+      <nav
+        class="min-w-0 max-w-full desktop:flex-2"
+        aria-label="Navegación del pie de página"
+      >
+        <ul class="m-0 flex list-none flex-wrap justify-center gap-x-6 gap-y-2 p-0">
+          <include src="./views/components/navigation-item.html">
+            {
+              "linkClass": "footer-nav-link",
+              "href": "./index.html",
+              "page": "inicio",
+              "label": "Inicio"
+            }
+          </include>
+
+          <include src="./views/components/navigation-item.html">
+            {
+              "linkClass": "footer-nav-link",
+              "href": "./ponentes.html",
+              "page": "ponentes",
+              "label": "Ponentes"
+            }
+          </include>
+
+          <include src="./views/components/navigation-item.html">
+            {
+              "linkClass": "footer-nav-link",
+              "href": "https://entre-lineas-literario.netlify.app/jornadas",
+              "page": "jornadas",
+              "label": "Las jornadas"
+            }
+          </include>
+
+          <include src="./views/components/navigation-item.html">
+            {
+              "linkClass": "footer-nav-link",
+              "href": "https://entre-lineas-literario.netlify.app/participa",
+              "page": "participa",
+              "label": "Participa"
+            }
+          </include>
+        <include src="./views/components/navigation-item.html">
+            {"linkClass": "footer-nav-link", "href": "./talleres.html", "page": "talleres", "label": "Talleres"}
+          </include>
+        </ul>
+      </nav>
+
+      <ul
+        class="m-0 flex list-none justify-center gap-1 p-0 desktop:flex-1 desktop:justify-end"
+        aria-label="Redes sociales"
+      >
+        <include src="./views/components/social-link.html">
+          {
+            "href": "https://www.instagram.com/entrelineasjornadasliterarias/",
+            "label": "Instagram de Entre líneas",
+            "icon": "fa-brands fa-instagram"
+          }
+        </include>
+
+        <include src="./views/components/social-link.html">
+          {
+            "href": "https://www.facebook.com/profile.php?id=61596195926225",
+            "label": "Facebook de Entre líneas",
+            "icon": "fa-brands fa-facebook-f"
+          }
+        </include>
+
+        <include src="./views/components/social-link.html">
+          {
+            "href": "https://www.youtube.com/@Entrel%C3%ADneasJornadasliterarias",
+            "label": "YouTube de Entre líneas",
+            "icon": "fa-brands fa-youtube"
+          }
+        </include>
+      </ul>
+    </div>
+  </div>
+</footer>
+

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <include src="./views/components/page-head.html">
+      {
+        "title": "Ponentes | Entre líneas",
+        "description": "Conoce a los ponentes de Entre líneas: narrativa, poesía, edición, traducción y talleres de escritura en Castellón de la Plana."
+      }
+    </include>
+  </head>
+
+  <body class="page-frame" data-page="ponentes">
+    <include src="./views/components/skip-link.html"></include>
+
+    <include src="./views/header.html"></include>
+
+    <main class="flex-1" id="contenido" tabindex="-1">
+      <section class="py-16 site-shell" aria-labelledby="titulo-pagina">
+        <h1 class="m-0 mb-10 text-center font-serif text-[clamp(2.25rem,5vw,3.5rem)] leading-[1.2] font-medium text-brand" id="titulo-pagina">Ponentes</h1>
+
+        <ul class="m-0 flex list-disc flex-wrap gap-x-8 gap-y-12 p-0">
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-clara-montes",
+              "name": "Clara Montes",
+              "description": "Narradora y coordinadora de clubes de lectura. En su charla abordará cómo construir personajes creíbles y transformar experiencias cotidianas como punto de partida de un relato.",
+              "image": "./assets/images/ponentes/clara-montes.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Clara Montes",
+              "width": "960",
+              "height": "640",
+              "loading": "eager"
+            }
+          </include>
+
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-daniel-valero",
+              "name": "Daniel Valero",
+              "description": "Editor y lector de manuscritos. Explicará cómo revisar un borrador, detectar problemas de estructura y preparar un texto para presentarlo a un concurso literario.",
+              "image": "./assets/images/ponentes/daniel-valero.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Daniel Valero",
+              "width": "960",
+              "height": "640",
+              "loading": "eager"
+            }
+          </include>
+
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-lucia-vidal",
+              "name": "Lucía Vidal",
+              "description": "Poeta y docente de escritura. Propondrá un taller para explorar el ritmo, las imágenes y la elección de palabras a través de ejercicios breves de creación poética.",
+              "image": "./assets/images/ponentes/lucia-vidal.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Lucía Vidal",
+              "width": "960",
+              "height": "637",
+              "loading": "eager"
+            }
+          </include>
+
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-marcos-ferrer",
+              "name": "Marcos Ferrer",
+              "description": "Periodista cultural y autor de relatos. Compartirá técnicas de documentación y observación para convertir lugares y recuerdos en escenarios y conflictos narrativos.",
+              "image": "./assets/images/ponentes/marcos-ferrer.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Marcos Ferrer",
+              "width": "960",
+              "height": "640",
+              "loading": "lazy"
+            }
+          </include>
+
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-ines-navarro",
+              "name": "Inés Navarro",
+              "description": "Profesora de escritura creativa. Guiará un curso sobre la voz narrativa, el punto de vista y la construcción de diálogos que ayuden a desarrollar una historia.",
+              "image": "./assets/images/ponentes/ines-navarro.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Inés Navarro",
+              "width": "960",
+              "height": "1440",
+              "loading": "lazy"
+            }
+          </include>
+
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-sergio-beltran",
+              "name": "Sergio Beltrán",
+              "description": "Guionista y narrador. Analizará la relación entre literatura y cine, y mostrará cómo organizar escenas y mantener la tensión desde el comienzo hasta el desenlace.",
+              "image": "./assets/images/ponentes/sergio-beltran.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Sergio Beltrán",
+              "width": "960",
+              "height": "1444",
+              "loading": "lazy"
+            }
+          </include>
+
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-elena-costa",
+              "name": "Elena Costa",
+              "description": "Traductora y mediadora de lectura. Conversará sobre cómo viajan las historias entre lenguas y culturas, y sobre las decisiones que dan forma a una traducción literaria.",
+              "image": "./assets/images/ponentes/elena-costa.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Elena Costa",
+              "width": "960",
+              "height": "640",
+              "loading": "lazy"
+            }
+          </include>
+
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-adrian-soler",
+              "name": "Adrián Soler",
+              "description": "Autor de literatura juvenil. Propondrá recursos para crear protagonistas cercanos, desarrollar sus conflictos y construir historias que conecten con quienes empiezan a descubrir la lectura.",
+              "image": "./assets/images/ponentes/adrian-soler.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Adrián Soler",
+              "width": "960",
+              "height": "938",
+              "loading": "lazy"
+            }
+          </include>
+
+          <include src="./views/components/speaker-card.html">
+            {
+              "id": "nombre-raquel-medina",
+              "name": "Raquel Medina",
+              "description": "Bibliotecaria y dinamizadora cultural. Dirigirá una sesión de lectura compartida con estrategias para interpretar relatos, intercambiar puntos de vista y descubrir nuevas voces literarias.",
+              "image": "./assets/images/ponentes/raquel-medina.jpg",
+              "alt": "Fotografía ilustrativa del perfil de Raquel Medina",
+              "width": "960",
+              "height": "638",
+              "loading": "lazy"
+            }
+          </include>
+        </ul>
+
+        <include src="./views/components/project-credits.html"></include>
+      </section>
+    </main>
+
+    <include src="./views/footer.html"></include>
+
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>
+
