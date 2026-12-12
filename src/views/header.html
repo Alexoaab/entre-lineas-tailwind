@@ -1,4 +1,4 @@
-<header class="bg-paper py-3 [[data-page=ponentes]_&]:border-b [[data-page=ponentes]_&]:border-border">
+<header class="bg-paper py-3 border-border [[data-page=ponentes]_&]:border-b [[data-page=talleres]_&]:border-b">
   <nav
     class="relative flex flex-wrap items-center justify-between py-2"
     aria-label="Navegación principal"
@@ -14,12 +14,13 @@
         class="cursor-pointer rounded-brand border border-black/15 px-3 py-1 text-xl leading-none text-black/65 min-[62rem]:hidden"
         type="button"
         data-menu-toggle
-        
         aria-controls="menu-principal"
         aria-expanded="false"
         aria-label="Abrir o cerrar el menú"
       >
-        <svg class="inline-block size-[1.5em] align-middle" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"/></svg>
+        <svg class="inline-block size-[1.5em] align-middle" viewBox="0 0 30 30" aria-hidden="true">
+          <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"/>
+        </svg>
       </button>
 
       <div
@@ -53,8 +54,14 @@
               "label": "Participa"
             }
           </include>
-        <include src="./views/components/navigation-item.html">
-            {"linkClass": "header-nav-link", "href": "./talleres.html", "page": "talleres", "label": "Talleres"}
+
+          <include src="./views/components/navigation-item.html">
+            {
+              "linkClass": "header-nav-link",
+              "href": "./talleres.html",
+              "page": "talleres",
+              "label": "Talleres"
+            }
           </include>
         </ul>
       </div>

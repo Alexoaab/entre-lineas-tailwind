@@ -1,67 +1,32 @@
-# UOC Boilerplate
+# Entre líneas · PEC3
 
-UOC Boilerplate is a starter template for the HTML and CSS Tools courses from the [Master's Program in Multimedia Applications](https://estudis.uoc.edu/ca/masters-universitaris/aplicacions-multimedia/presentacio) and the [Master's Program in Web App and Website Development](https://estudis.uoc.edu/ca/masters-universitaris/desenvolupament-llocs-aplicacions-web/presentacio) at the [Universitat Oberta de Catalunya](https://www.uoc.edu). It aims to provide a basic, modern frontend web development starter pack based on Parcel and including a Sass compiler, an ES6 transpiler, minifiers, an image transformer, and development tools.
+Proyecto de Alejandro Ramón Albaladejo Beltrán para Herramientas HTML y CSS II de la UOC. Parte de UOC Boilerplate 3.14.0, de Jordi Tarrida, con licencia MIT.
 
-This is the 3.x version of UOC Boilerplate, available since the UOC 2020-2 semester.
+## Ejecución local
 
-## Requirements
+El proyecto utiliza Node.js 24.13.1. Desde la raíz, `npm ci` instala las versiones registradas en `package-lock.json`. Para editar y previsualizar el sitio, ejecuta `npm run dev` y abre http://localhost:8123/.
 
-[Node.js](http://nodejs.org/) >= 18.x
+Detén el servidor de desarrollo antes de generar la versión de producción. Ambos procesos utilizan la carpeta `dist`.
 
-## Getting started
+```sh
+npm run build
+npm test
+```
 
-Clone this repository with `git clone`, or download a .zip file using the top right green button.
+Parcel compila las tres entradas de `package.json` y guarda los archivos para publicar en `dist`. Las pruebas de Node.js comprueban esa salida, los estilos, las plantillas, las dimensiones reales de los retratos, los identificadores y los destinos locales de enlaces y recursos. Netlify utiliza la misma tarea de compilación.
 
-Using the Terminal, navigate to the project folder and run `npm install`.
+## Organización del sitio
 
-## Features
+La página de inicio y la página de ponentes reproducen las dos páginas de la PEC2 con Tailwind CSS 4. La página de talleres parte de un diseño editable en Figma y se ha integrado con ayuda de Codex.
 
-- Uses [Parcel v2](https://parceljs.org) module bundler.
-- NPM scripts for fast development and production build (see Commands below).
+Las tres páginas utilizan las mismas plantillas de PostHTML en `src/views`, los componentes de `src/views/components` y el menú de `src/assets/scripts/main.js`. Los datos se pasan mediante cada etiqueta `<include>`. El tema y las clases compartidas se definen en `src/assets/styles/main.css`. La hoja `talleres.css` toma ese tema como referencia y agrupa las utilidades que repite la página de talleres.
 
-### Stylesheets
+## Enlaces y recursos
 
-- [Sass/SCSS](https://sass-lang.com) to CSS compilation (`@parcel/transformer-sass`).
-- Transpilation of modern CSS synthax to support older bvrowsers, based on `browserslist`, including vendor prefixing and synthax lowering, with [PostCSS](https://postcss.org/) (`@parcel/transformer-postcss`).
-- Minification and optimization of CSS files on production builds with [`lightningcss`](https://github.com/parcel-bundler/lightningcss) (`@parcel/optimizer-css`).
+- Sitio de la PEC3 en https://entre-lineas-tailwind.netlify.app/
+- Repositorio en https://github.com/Alexoaab/entre-lineas-tailwind
+- Página de las jornadas y página de participación en https://entre-lineas-literario.netlify.app/
+- Diseño de la página de talleres en https://www.figma.com/design/2wixhE221Kd78BVxd6ke1V
+- Plantilla de partida en https://github.com/uoc-advanced-html-css/uoc-boilerplate
 
-### HTML
-
-- Minification and optimization of CSS files on production builds [`htmlnano`](https://github.com/posthtml/htmlnano) (`@parcel/optimizer-htmlnano`).
-- [PostHTML](https://github.com/posthtml/posthtml) (`@parcel/transformer-posthtml`) features:
-  - Include partial HTML files with [`posthtml-include`](https://github.com/posthtml/posthtml-include).
-
-### Scripts
-
-- Transpilation of modern JavaScript synthax to support older browsers, based on `browserslist`, with with [Babel](https://babeljs.io/) (`@parcel/transformer-babel`).
-- Minification and optimization of JS code with [SWC](https://swc.rs/) (`@parcel/optimizer-swc`).
-
-### Images
-
-- Image transformation with [`sharp`](https://sharp.pixelplumbing.com/) ([`@parcel/transformer-image`](https://parceljs.org/recipes/image/)).
-
-### Development
-
-- Development server launch and live reloading on file changes.
-- Friendly error reporting.
-
-## How to use this boilerplate
-
-Content lives inside the `src/` folder. If you do not want to change the configuration or are unsure about what you are doing, do not edit files outside the `src/` folder.
-
-Always run the following commands during the development stage and for production builds. Please note that it is expected that all projects built with this boilerplate are compiled using `npm run build` before they are published.
-
-### Commands
-
-| Command         | Description                                                                                                                                                                                                                                                                                                                                                         |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`   | Runs a local web server for development and opens the browser to display it. Automatically compiles styles and scripts whenever a file in `src/` is changed, and live reloads the browser. This is what _must be run_ on the development stage.                                                                                                                     |
-| `npm run build` | Compiles and minifies and optimizes the files in the assets folder. The generated compiled and optimized files are located in the `dist/` folder. This is what _must be run_ before publishing the project. This is also the build command to be run by external deployment services such as Netlify. The publishable files are then located in the `dist/` folder. |
-| `npm run clean` | Deletes the current `/dist` folder and cache folders.                                                                                                                                                                                                                                                                                                               |
-| `npm run test`  | Displays a success message if everything is working as expected.                                                                                                                                                                                                                                                                                                    |
-
-## Need help? / Want to help out?
-
-Feel free to create a [new issue](https://github.com/uoc-advanced-html-css/uoc-boilerplate/issues/new/) or drop me a line at jorditarrida@uoc.edu.
-
-Are you using this Boilerplate for your projects or for educational purposes? I would love to hear about it!
+Los nueve retratos de perfiles ficticios proceden de la PEC2 y se generaron con ChatGPT de OpenAI. Los iconos son de Font Awesome Free 7.3.1, de Fonticons, Inc. El icono de pestaña adapta `book-open` bajo CC BY 4.0. Las licencias de los iconos, fuentes y código se detallan en https://fontawesome.com/license/free.
