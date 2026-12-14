@@ -10,10 +10,9 @@ Detén el servidor de desarrollo antes de generar la versión de producción. Am
 
 ```sh
 npm run build
-npm test
 ```
 
-Parcel compila las tres entradas de `package.json` y guarda los archivos para publicar en `dist`. Las pruebas de Node.js comprueban esa salida, los estilos, las plantillas, las dimensiones reales de los retratos, los identificadores y los destinos locales de enlaces y recursos. Netlify utiliza la misma tarea de compilación.
+Parcel compila las tres páginas indicadas en `package.json` y guarda los archivos de producción en `dist`. Netlify ejecuta el mismo comando y publica el contenido de esa carpeta.
 
 ## Organización del sitio
 

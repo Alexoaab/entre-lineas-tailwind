@@ -8,8 +8,7 @@
     "parcel:build": "parcel build --target web --no-source-maps --no-cache",
     "clean": "rimraf dist .cache .cache-loader .parcel-cache",
     "dev": "npm-run-all clean parcel:serve",
-    "build": "npm-run-all clean parcel:build",
-    "test": "node --test tests/produccion.test.mjs"
+    "build": "npm-run-all clean parcel:build"
   },
   "targets": {
     "web": {

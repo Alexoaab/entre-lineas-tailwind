@@ -54,7 +54,7 @@
   }
 
   .skip-link {
-    @apply fixed top-4 left-1/2 z-[1100] w-max max-w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-[200%] rounded-brand bg-brand px-4 py-3 text-white focus:translate-y-0;
+    @apply fixed top-4 left-1/2 z-1100 w-max max-w-[calc(100%-2rem)] -translate-x-1/2 translate-y-[-200%] rounded-brand bg-brand px-4 py-3 text-white focus:translate-y-0;
   }
 
   .speaker-item {
@@ -66,7 +66,7 @@
   }
 
   .speaker-photo {
-    @apply block h-auto w-full rounded-brand aspect-[7/5] object-cover object-[center_35%];
+    @apply block h-auto w-full rounded-brand aspect-7/5 object-cover object-[center_35%];
   }
 
   .speaker-body {
