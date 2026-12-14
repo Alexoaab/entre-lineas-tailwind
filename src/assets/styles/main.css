@@ -1,0 +1,81 @@
+@import "tailwindcss" source("../../");
+@import "@fortawesome/fontawesome-free/css/all.css";
+
+/* Valores del diseño de Entre líneas que se conservarán en la recreación. */
+@theme {
+  --color-brand: #7a284b;
+  --color-paper: #fbf7ef;
+  --color-ink: #29222a;
+  --color-border: #e2d6dd;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --radius-brand: 0.75rem;
+  --breakpoint-tablet: 48rem;
+  --breakpoint-desktop: 64rem;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-brand);
+    outline-offset: 4px;
+  }
+}
+
+/* Patrones compartidos extraídos de las utilidades del HTML. */
+@layer components {
+  .site-shell {
+    @apply mx-auto w-full px-3 min-[36rem]:max-w-[540px] tablet:max-w-[720px] min-[62rem]:max-w-[960px] min-[75rem]:max-w-[1140px] min-[87.5rem]:max-w-[1320px];
+  }
+
+  .action-link {
+    @apply inline-block rounded-brand border px-3 py-1.5 text-center text-base leading-normal no-underline transition-colors;
+  }
+
+  .social-link {
+    @apply inline-flex size-11 items-center justify-center rounded-full text-xl text-brand no-underline hover:bg-paper hover:text-brand;
+  }
+
+  .page-frame {
+    @apply flex min-h-screen flex-col bg-paper font-sans text-base leading-normal text-ink wrap-break-word;
+  }
+
+  .skip-link {
+    @apply fixed top-4 left-1/2 z-[1100] w-max max-w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-[200%] rounded-brand bg-brand px-4 py-3 text-white focus:translate-y-0;
+  }
+
+  .speaker-item {
+    @apply @container/speaker min-w-0 grow-0 shrink-0 basis-full marker:text-transparent tablet:basis-[calc((100%-2rem)/2)] desktop:basis-[calc((100%-4rem)/3)];
+  }
+
+  .speaker-card {
+    @apply relative flex h-full min-w-0 flex-col border-0 bg-transparent text-center text-ink;
+  }
+
+  .speaker-photo {
+    @apply block h-auto w-full rounded-brand aspect-[7/5] object-cover object-[center_35%];
+  }
+
+  .speaker-body {
+    @apply flex-auto px-1 pt-5 pb-0 @min-[22rem]/speaker:px-4 @min-[22rem]/speaker:pt-6;
+  }
+
+  .speaker-name {
+    @apply m-0 mb-3 font-serif text-2xl leading-[1.25] font-medium text-brand @min-[22rem]/speaker:text-[1.75rem];
+  }
+
+  .speaker-description {
+    @apply m-0 text-base leading-[1.65] @min-[22rem]/speaker:text-[1.0625rem];
+  }
+
+  .header-nav-link {
+    @apply block py-2 text-ink/65 no-underline hover:text-ink/80 min-[62rem]:px-2 aria-[current=page]:font-bold aria-[current=page]:underline aria-[current=page]:underline-offset-[0.25em];
+  }
+
+  .footer-nav-link {
+    @apply inline-block px-1 py-2.5 text-ink no-underline hover:text-brand hover:underline hover:underline-offset-[0.25em] aria-[current=page]:font-bold aria-[current=page]:underline aria-[current=page]:underline-offset-[0.25em];
+  }
+
+  .brand-link {
+    @apply inline-flex max-w-full items-center gap-2.5 py-2 font-serif text-2xl font-bold text-brand no-underline whitespace-normal hover:underline hover:underline-offset-[0.2em];
+  }
+}

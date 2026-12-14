@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <include src="./views/components/page-head.html">
+      {
+        "title": "Entre líneas | Jornadas y concurso literario",
+        "description": "Entre líneas: jornadas y concurso literario en Castellón de la Plana. Charlas, talleres y cursos de escritura."
+      }
+    </include>
+  </head>
+
+  <body class="page-frame" data-page="inicio">
+    <include src="./views/components/skip-link.html"></include>
+
+    <include src="./views/header.html"></include>
+
+    <main class="flex-1" id="contenido" tabindex="-1">
+      <include src="./views/components/poster.html"></include>
+    </main>
+
+    <include src="./views/footer.html"></include>
+
+    <script
+      type="module"
+      src="./assets/scripts/main.js"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<div class="@container/poster-actions w-full tablet:col-start-2 tablet:row-start-4 tablet:self-end tablet:p-6 desktop:col-start-5 desktop:px-0 desktop:pt-6 desktop:pb-0">
+  <div class="flex flex-col gap-3 @min-[28rem]/poster-actions:flex-row @min-[28rem]/poster-actions:flex-wrap">
+    <include src="./views/components/action-link.html">
+      {
+        "variantClasses": "border-brand bg-brand text-white hover:border-[#62203c] hover:bg-[#682240]",
+        "href": "https://entre-lineas-literario.netlify.app/jornadas",
+        "label": "Conoce las jornadas"
+      }
+    </include>
+
+    <include src="./views/components/action-link.html">
+      {
+        "variantClasses": "border-brand bg-transparent text-brand hover:bg-brand hover:text-white",
+        "href": "https://entre-lineas-literario.netlify.app/participa",
+        "label": "Participa en el concurso"
+      }
+    </include>
+  </div>
+</div>
