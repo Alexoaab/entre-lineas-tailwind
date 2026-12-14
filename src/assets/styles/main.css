@@ -1,12 +1,14 @@
 @import "tailwindcss" source("../../");
 @import "@fortawesome/fontawesome-free/css/all.css";
 
-/* Valores del diseño de Entre líneas que se conservarán en la recreación. */
+/* Tema visual de Entre líneas. */
 @theme {
   --color-brand: #7a284b;
   --color-paper: #fbf7ef;
   --color-ink: #29222a;
   --color-border: #e2d6dd;
+  --color-muted: #665e64;
+  --color-soft: #f1e6e9;
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-serif: Georgia, "Times New Roman", serif;
   --radius-brand: 0.75rem;
@@ -29,6 +31,18 @@
 
   .action-link {
     @apply inline-block rounded-brand border px-3 py-1.5 text-center text-base leading-normal no-underline transition-colors;
+  }
+
+  .action-primary {
+    @apply border-brand bg-brand text-white hover:border-[#62203c] hover:bg-[#682240];
+  }
+
+  .action-secondary {
+    @apply border-brand bg-transparent text-brand hover:bg-brand hover:text-white;
+  }
+
+  .section-label {
+    @apply w-full text-xs leading-normal font-bold tracking-[0.12em] uppercase;
   }
 
   .social-link {

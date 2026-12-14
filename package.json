@@ -9,7 +9,7 @@
     "clean": "rimraf dist .cache .cache-loader .parcel-cache",
     "dev": "npm-run-all clean parcel:serve",
     "build": "npm-run-all clean parcel:build",
-    "test": "echo 'Everything is working as expected \u2705\nStart working on your project by running \\033[1mnpm run dev\\033[0m'"
+    "test": "node --test tests/produccion.test.mjs"
   },
   "targets": {
     "web": {
@@ -52,8 +52,6 @@
     "tailwindcss": "4.3.5"
   },
   "dependencies": {
-    "@fontsource/inter": "5.3.1",
-    "@fontsource/libre-baskerville": "5.3.1",
     "@fortawesome/fontawesome-free": "7.3.1"
   }
 }
